@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A–Z Diseases | HealthCare+</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #fff9f9;
+      color: #333;
+      line-height: 1.7;
+      padding-bottom: 50px;
+    }
+    header {
+      background: #ff6b6b;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 30px;
+      font-weight: 700;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(255,107,107,0.2);
+      padding: 30px;
+    }
+    h2 {
+      color: #ff4a4a;
+      margin-top: 30px;
+      font-size: 26px;
+      border-bottom: 2px solid #ffb6b6;
+      padding-bottom: 8px;
+    }
+    .disease {
+      margin: 12px 0;
+      background: #fff4f4;
+      border-radius: 10px;
+      padding: 15px 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .disease:hover {
+      background: #ffe1e1;
+      transform: translateX(5px);
+    }
+    .details {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #fff0f0;
+      border-left: 3px solid #ff6b6b;
+      border-radius: 8px;
+    }
+    .details p {
+      margin: 5px 0;
+      font-size: 15px;
+    }
+    .img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+    footer {
+      text-align: center;
+      background: #ff6b6b;
+      color: white;
+      padding: 15px;
+      font-size: 15px;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>A–Z Disease Information</header>
+
+  <div class="container">
+
+    <!-- A -->
+    <h2>A</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Asthma
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/asthma-concept-illustration_114360-18025.jpg" class="img">
+        <p><strong>Symptoms:</strong> Shortness of breath, wheezing, chest tightness, coughing.</p>
+        <p><strong>Cure:</strong> Inhalers, avoiding triggers, medications, and regular check-ups.</p>
+      </div>
+    </div>
+
+    <!-- B -->
+    <h2>B</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Bronchitis
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/bronchitis-concept-illustration_114360-9404.jpg" class="img">
+        <p><strong>Symptoms:</strong> Cough with mucus, fatigue, breathing difficulty.</p>
+        <p><strong>Cure:</strong> Rest, fluids, steam inhalation, and antibiotics (if bacterial).</p>
+      </div>
+    </div>
+
+    <!-- C -->
+    <h2>C</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Chickenpox
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/chickenpox-concept-illustration_114360-12956.jpg" class="img">
+        <p><strong>Symptoms:</strong> Itchy rashes, fever, tiredness, loss of appetite.</p>
+        <p><strong>Cure:</strong> Rest, calamine lotion, antiviral medicines, and hydration.</p>
+      </div>
+    </div>
+
+    <!-- D -->
+    <h2>D</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Diabetes
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/diabetes-awareness-concept-illustration_114360-9021.jpg" class="img">
+        <p><strong>Symptoms:</strong> Frequent urination, thirst, fatigue, slow wound healing.</p>
+        <p><strong>Cure:</strong> Insulin, exercise, balanced diet, blood sugar monitoring.</p>
+      </div>
+    </div>
+
+    <!-- E -->
+    <h2>E</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Ebola
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/ebola-virus-concept-illustration_114360-8200.jpg" class="img">
+        <p><strong>Symptoms:</strong> Fever, body aches, bleeding, weakness.</p>
+        <p><strong>Cure:</strong> Intensive medical care, fluids, antiviral research in progress.</p>
+      </div>
+    </div>
+
+    <!-- F -->
+    <h2>F</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Flu (Influenza)
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/influenza-concept-illustration_114360-11679.jpg" class="img">
+        <p><strong>Symptoms:</strong> Fever, cough, sore throat, body aches, fatigue.</p>
+        <p><strong>Cure:</strong> Rest, fluids, antiviral medicines, flu vaccination.</p>
+      </div>
+    </div>
+
+    <!-- G -->
+    <h2>G</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Gastritis
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/gastritis-concept-illustration_114360-11777.jpg" class="img">
+        <p><strong>Symptoms:</strong> Burning stomach pain, nausea, bloating, vomiting.</p>
+        <p><strong>Cure:</strong> Antacids, antibiotics (if infection), avoid spicy foods.</p>
+      </div>
+    </div>
+
+    <!-- H -->
+    <h2>H</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Hypertension
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/high-blood-pressure-concept-illustration_114360-8030.jpg" class="img">
+        <p><strong>Symptoms:</strong> Headache, dizziness, blurred vision, shortness of breath.</p>
+        <p><strong>Cure:</strong> Low-salt diet, regular exercise, prescribed medications.</p>
+      </div>
+    </div>
+
+    <!-- I -->
+    <h2>I</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Influenza (Common Cold)
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/common-cold-concept-illustration_114360-8350.jpg" class="img">
+        <p><strong>Symptoms:</strong> Sneezing, sore throat, mild fever, cough.</p>
+        <p><strong>Cure:</strong> Rest, hydration, warm fluids, steam inhalation.</p>
+      </div>
+    </div>
+        <!-- J -->
+    <h2>J</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Jaundice
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/liver-disease-concept-illustration_114360-11839.jpg" class="img">
+        <p><strong>Symptoms:</strong> Yellowing of eyes and skin, dark urine, fatigue.</p>
+        <p><strong>Cure:</strong> Hydration, liver rest, avoid alcohol, medical treatment.</p>
+      </div>
+    </div>
+
+    <!-- K -->
+    <h2>K</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Kidney Disease
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/kidney-disease-illustration_1308-103091.jpg" class="img">
+        <p><strong>Symptoms:</strong> Swelling in legs, fatigue, nausea, changes in urine output.</p>
+        <p><strong>Cure:</strong> Dialysis, low-salt diet, medications, kidney transplant (severe cases).</p>
+      </div>
+    </div>
+
+    <!-- L -->
+    <h2>L</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Lung Cancer
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/lung-cancer-concept-illustration_114360-7743.jpg" class="img">
+        <p><strong>Symptoms:</strong> Persistent cough, chest pain, weight loss.</p>
+        <p><strong>Cure:</strong> Surgery, chemotherapy, radiation therapy, targeted drugs.</p>
+      </div>
+    </div>
+
+    <!-- M -->
+    <h2>M</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Malaria
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/malaria-concept-illustration_114360-8939.jpg" class="img">
+        <p><strong>Symptoms:</strong> Fever, chills, sweating, headache.</p>
+        <p><strong>Cure:</strong> Antimalarial drugs, rest, mosquito prevention.</p>
+      </div>
+    </div>
+
+    <!-- N -->
+    <h2>N</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Norovirus
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/virus-infection-concept-illustration_114360-6936.jpg" class="img">
+        <p><strong>Symptoms:</strong> Vomiting, diarrhea, stomach pain.</p>
+        <p><strong>Cure:</strong> Hydration, rest, avoid contaminated food and water.</p>
+      </div>
+    </div>
+
+    <!-- O -->
+    <h2>O</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Osteoporosis
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/osteoporosis-concept-illustration_114360-12778.jpg" class="img">
+        <p><strong>Symptoms:</strong> Weak bones, back pain, posture changes.</p>
+        <p><strong>Cure:</strong> Calcium & vitamin D intake, exercise, medications.</p>
+      </div>
+    </div>
+
+    <!-- P -->
+    <h2>P</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Pneumonia
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/pneumonia-concept-illustration_114360-5055.jpg" class="img">
+        <p><strong>Symptoms:</strong> Cough, fever, chest pain, difficulty breathing.</p>
+        <p><strong>Cure:</strong> Antibiotics, rest, fluids, oxygen support if needed.</p>
+      </div>
+    </div>
+
+    <!-- Q -->
+    <h2>Q</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Q Fever
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/virus-concept-illustration_114360-2804.jpg" class="img">
+        <p><strong>Symptoms:</strong> High fever, muscle pain, fatigue.</p>
+        <p><strong>Cure:</strong> Antibiotics (doxycycline), rest, avoiding infected animals.</p>
+      </div>
+    </div>
+
+    <!-- R -->
+    <h2>R</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Rabies
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/rabies-virus-concept-illustration_114360-7682.jpg" class="img">
+        <p><strong>Symptoms:</strong> Fever, muscle spasms, hydrophobia, paralysis.</p>
+        <p><strong>Cure:</strong> Immediate vaccination after animal bite, supportive care.</p>
+      </div>
+    </div>
+
+    <!-- S -->
+    <h2>S</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Skin Cancer
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/skin-cancer-concept-illustration_114360-9721.jpg" class="img">
+        <p><strong>Symptoms:</strong> Unusual skin spots, moles, or lesions.</p>
+        <p><strong>Cure:</strong> Surgery, radiation therapy, topical treatments.</p>
+      </div>
+    </div>
+
+    <!-- T -->
+    <h2>T</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Tuberculosis
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/tuberculosis-concept-illustration_114360-11400.jpg" class="img">
+        <p><strong>Symptoms:</strong> Persistent cough, night sweats, weight loss.</p>
+        <p><strong>Cure:</strong> Long-term antibiotics, rest, good nutrition.</p>
+      </div>
+    </div>
+
+    <!-- U -->
+    <h2>U</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Ulcer
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/stomach-ulcer-concept-illustration_114360-8490.jpg" class="img">
+        <p><strong>Symptoms:</strong> Burning stomach pain, nausea, bloating.</p>
+        <p><strong>Cure:</strong> Antacids, antibiotics (if bacterial), avoiding spicy food.</p>
+      </div>
+    </div>
+
+    <!-- V -->
+    <h2>V</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Varicose Veins
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/varicose-veins-concept-illustration_114360-8361.jpg" class="img">
+        <p><strong>Symptoms:</strong> Swollen, twisted veins, leg pain, heaviness.</p>
+        <p><strong>Cure:</strong> Compression stockings, exercise, surgery (if severe).</p>
+      </div>
+    </div>
+
+    <!-- W -->
+    <h2>W</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Whooping Cough
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/whooping-cough-concept-illustration_114360-10789.jpg" class="img">
+        <p><strong>Symptoms:</strong> Severe coughing fits, difficulty breathing.</p>
+        <p><strong>Cure:</strong> Antibiotics, rest, vaccination prevention.</p>
+      </div>
+    </div>
+
+    <!-- X -->
+    <h2>X</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Xeroderma Pigmentosum
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/skin-disease-concept-illustration_114360-8484.jpg" class="img">
+        <p><strong>Symptoms:</strong> Extreme sensitivity to sunlight, freckling, skin damage.</p>
+        <p><strong>Cure:</strong> Avoid sunlight, protective clothing, regular dermatology care.</p>
+      </div>
+    </div>
+
+    <!-- Y -->
+    <h2>Y</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Yellow Fever
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/yellow-fever-concept-illustration_114360-8264.jpg" class="img">
+        <p><strong>Symptoms:</strong> Fever, chills, jaundice, muscle pain.</p>
+        <p><strong>Cure:</strong> Rest, fluids, vaccination for prevention.</p>
+      </div>
+    </div>
+
+    <!-- Z -->
+    <h2>Z</h2>
+    <div class="disease" onclick="toggleDetails(this)">
+      Zika Virus
+      <div class="details">
+        <img src="https://img.freepik.com/free-vector/zika-virus-concept-illustration_114360-8988.jpg" class="img">
+        <p><strong>Symptoms:</strong> Fever, rash, joint pain, red eyes.</p>
+        <p><strong>Cure:</strong> Rest, hydration, mosquito prevention, no specific antiviral treatment.</p>
+      </div>
+    </div>
+
+  <footer>© 2025 HealthCare+ | Health Information for All</footer>
+
+  <script>
+    function toggleDetails(element) {
+      const details = element.querySelector('.details');
+      const isVisible = details.style.display === 'block';
+      document.querySelectorAll('.details').forEach(d => d.style.display = 'none');
+      details.style.display = isVisible ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>

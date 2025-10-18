@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrition Guide | HealthCare+</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e8fff1, #f5fff9);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(90deg, #32cd32, #7ed957);
+      color: white;
+      text-align: center;
+      padding: 40px 10px;
+      font-size: 2rem;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(50, 205, 50, 0.4);
+      letter-spacing: 1px;
+    }
+
+    .nutrition-container {
+      max-width: 1200px;
+      margin: 50px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding: 0 20px;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 10px 25px rgba(50, 205, 50, 0.25);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #228b22;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      margin: 60px 0 20px;
+      color: #444;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: #228b22;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🌿 Top 20 Nutritions You Should Take</header>
+
+  <section class="nutrition-container">
+    <!-- 1 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2016/03/05/22/40/vitamins-1239277_1280.jpg" alt="Vitamin C">
+      <div class="card-content">
+        <h3>Vitamin C</h3>
+        <p>Boosts immunity, helps in healing, and supports skin health. Found in oranges, kiwi, and broccoli.</p>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2017/02/23/13/05/vitamin-d-2098671_1280.jpg" alt="Vitamin D">
+      <div class="card-content">
+        <h3>Vitamin D</h3>
+        <p>Crucial for bone strength and calcium absorption. Best source — sunlight & fortified milk.</p>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2018/03/27/06/55/salmon-3264570_1280.jpg" alt="Omega-3 Fatty Acids">
+      <div class="card-content">
+        <h3>Omega-3 Fatty Acids</h3>
+        <p>Supports brain health and reduces inflammation. Found in fish oil, walnuts, and chia seeds.</p>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2016/11/23/00/37/nuts-1850127_1280.jpg" alt="Protein">
+      <div class="card-content">
+        <h3>Protein</h3>
+        <p>Essential for muscle growth and tissue repair. Found in eggs, beans, lentils, and tofu.</p>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2015/11/26/00/14/vegetables-1065050_1280.jpg" alt="Fiber">
+      <div class="card-content">
+        <h3>Fiber</h3>
+        <p>Improves digestion and supports gut health. Found in oats, apples, carrots, and leafy greens.</p>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2015/06/08/15/11/calcium-801594_1280.jpg" alt="Calcium">
+      <div class="card-content">
+        <h3>Calcium</h3>
+        <p>Keeps bones and teeth strong. Found in dairy, almonds, and green vegetables.</p>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/milk-1239351_1280.jpg" alt="Magnesium">
+      <div class="card-content">
+        <h3>Magnesium</h3>
+        <p>Helps regulate blood pressure and supports muscle function. Found in bananas, spinach, and nuts.</p>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2016/09/06/12/55/iron-1649729_1280.jpg" alt="Iron">
+      <div class="card-content">
+        <h3>Iron</h3>
+        <p>Prevents anemia and boosts energy. Found in spinach, red meat, and lentils.</p>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2017/04/07/01/53/zinc-2209035_1280.jpg" alt="Zinc">
+      <div class="card-content">
+        <h3>Zinc</h3>
+        <p>Supports immune function and wound healing. Found in nuts, seeds, and whole grains.</p>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="card">
+      <img src="https://cdn.pixabay.com/photo/2015/01/17/11/30/egg-602976_1280.jpg" alt="Vitamin B12">
+      <div class="card-content">
+        <h3>Vitamin B12</h3>
+        <p>Essential for red blood cell formation. Found in eggs, fish, and fortified cereals.</p>
+      </div>
+    </div>
+
+    <!-- 11 to 20 -->
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/food-1836439_1280.jpg"><div class="card-content"><h3>Vitamin A</h3><p>Supports vision and immune function. Found in carrots, sweet potatoes, and spinach.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2017/04/19/10/27/banana-2241947_1280.jpg"><div class="card-content"><h3>Potassium</h3><p>Maintains fluid balance and supports heart function. Found in bananas and avocados.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2016/11/29/09/32/salt-1869653_1280.jpg"><div class="card-content"><h3>Sodium</h3><p>Regulates water balance, but consume in moderation to avoid hypertension.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2016/07/14/10/03/seeds-1510392_1280.jpg"><div class="card-content"><h3>Phosphorus</h3><p>Works with calcium to build strong bones and teeth. Found in seeds and fish.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2018/01/08/18/22/avocado-3061432_1280.jpg"><div class="card-content"><h3>Healthy Fats</h3><p>Provide energy and aid vitamin absorption. Found in olive oil and avocados.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2017/04/06/18/07/water-2208931_1280.jpg"><div class="card-content"><h3>Water</h3><p>Essential for every bodily function — stay hydrated to flush out toxins.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2016/10/22/21/41/tea-1763906_1280.jpg"><div class="card-content"><h3>Antioxidants</h3><p>Fight free radicals and slow aging. Found in green tea and berries.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2016/02/24/14/48/berries-1214918_1280.jpg"><div class="card-content"><h3>Vitamin E</h3><p>Protects skin and strengthens immunity. Found in nuts and seeds.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2015/04/10/00/41/sunflower-seeds-715470_1280.jpg"><div class="card-content"><h3>Selenium</h3><p>Supports thyroid health and boosts antioxidants. Found in Brazil nuts.</p></div></div>
+    <div class="card"><img src="https://cdn.pixabay.com/photo/2016/07/13/08/31/herbs-1510393_1280.jpg"><div class="card-content"><h3>Herbal Nutrients</h3><p>Natural herbs like turmeric & ginger reduce inflammation and improve immunity.</p></div></div>
+
+  </section>
+
+  <footer>
+    <p>Want to explore more? <a href="index.html">Back to Home</a></p>
+  </footer>
+
+</body>
+</html>

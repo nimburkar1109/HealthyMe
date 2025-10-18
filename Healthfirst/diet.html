@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diet Assistant | HealthCare+</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #ffecd2, #fcb69f); /* Heart Rate style gradient */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: rgba(255,255,255,0.9);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #ff6b6b; /* Heart Rate heading color */
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #ff6b6b; } /* Hover color same as Heart Rate */
+
+    .section {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .section h2 { font-size: 3rem; margin-bottom: 30px; color: #ff4757; }
+    .section p { font-size: 1.5rem; margin-bottom: 20px; color: #333; }
+
+    input[type="text"], button {
+      padding: 15px 20px;
+      font-size: 1.5rem;
+      border-radius: 10px;
+      border: 2px solid #ff6b6b; /* Heart Rate input border */
+      margin-bottom: 20px;
+      outline: none;
+      transition: all 0.3s;
+    }
+
+    input[type="text"]:focus { border-color: #ff4757; transform: scale(1.05); }
+
+    button {
+      background: #ff6b6b; /* Heart Rate button color */
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover { background: #ff4757; transform: scale(1.05); }
+
+    #diet-result {
+      margin-top: 30px;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #ff4757; /* Heart Rate result color */
+      min-height: 50px;
+    }
+
+    @media(max-width:768px){
+      header h1 { font-size: 2rem; }
+      nav a { font-size: 1rem; }
+      .section h2 { font-size: 2.2rem; }
+      .section p, input[type="text"], button { font-size: 1.2rem; }
+      input[type="text"] { width: 250px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>HealthCare+</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="heart.html">Heart Rate</a>
+    <a href="bmi.html">BMI</a>
+    <a href="diet.html">Diet</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>Diet Assistant</h2>
+  <p>Type your goal to get a personalized diet recommendation</p>
+  
+  <input type="text" id="goal" placeholder="E.g., weight loss, muscle gain, maintain weight">
+  <button onclick="getDiet()">Get Recommendation</button>
+  <p id="diet-result"></p>
+</section>
+
+<script>
+function getDiet() {
+  let goal = document.getElementById("goal").value.toLowerCase().trim();
+  let diet = "";
+  let recommendation = "";
+
+  if (!goal) {
+    diet = "";
+    recommendation = "Please enter your goal first.";
+  } else if (goal.includes("weight")) {
+    diet = "Eat high-protein, low-carb meals with lots of vegetables.";
+    recommendation = "Recommended: Follow this plan and consult a dietitian if needed.";
+  } else if (goal.includes("muscle") || goal.includes("gain")) {
+    diet = "Eat protein-rich foods, complex carbs, and healthy fats.";
+    recommendation = "Recommended: Combine with exercise and check with a nutritionist.";
+  } else if (goal.includes("maintain") || goal.includes("weight maintenance")) {
+    diet = "Maintain a balanced diet with moderate calories.";
+    recommendation = "Recommended: Good for general health.";
+  } else {
+    diet = "Goal not recognized.";
+    recommendation = "Please enter a common goal like 'weight loss', 'muscle gain', or 'maintain weight'.";
+  }
+
+  document.getElementById("diet-result").innerHTML = `<strong>${diet}</strong><br>${recommendation}`;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthCare+</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f5f8fa, #dffaf6);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #008080;
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 600;
+    }
+
+    main {
+      padding: 40px 70px;
+    }
+
+    section {
+      margin-bottom: 70px;
+    }
+
+    h2 {
+      font-size: 36px;
+      font-weight: 800;
+      text-align: center;
+      color: #d63031;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 20px;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    /* HERO TEXT */
+    .hero-text {
+      text-align: center;
+      padding: 60px 20px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 60px;
+      font-weight: 800;
+      color: #008080;
+      margin-bottom: 15px;
+      line-height: 1.2;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+    }
+
+    .hero-text p {
+      font-size: 22px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    /* SEARCH BANNER */
+    .search-banner {
+      background: linear-gradient(135deg, #00c4cc, #008080);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 20px;
+      margin: 40px 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .search-banner h2 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .search-banner input {
+      width: 60%;
+      max-width: 500px;
+      padding: 15px 20px;
+      border-radius: 50px;
+      border: none;
+      font-size: 18px;
+      margin-right: 15px;
+    }
+
+    .search-banner button {
+      padding: 15px 25px;
+      border-radius: 50px;
+      border: none;
+      background-color: #ff6b6b;
+      color: white;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .search-banner button:hover {
+      background-color: #ff3b3b;
+      transform: scale(1.05);
+    }
+
+    /* ABOUT CARDS */
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 50px;
+      margin-top: 40px;
+    }
+
+    .card {
+      flex: 1 1 300px;
+      background: linear-gradient(145deg, #fff0f0, #ffd6d6);
+      border-radius: 20px;
+      padding: 30px;
+      min-width: 250px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s, background 0.3s;
+      cursor: pointer;
+    }
+
+    .card h2 {
+      font-size: 24px;
+      color: #d63031;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      color: #333;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .card button {
+      background: #008080;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      padding: 10px 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      background: #d8f9ea;
+    }
+
+    .card button:hover {
+      background: #005f5f;
+    }
+
+    /* HEALTH CATEGORIES */
+    .health-categories-section {
+      margin-top: 80px;
+    }
+
+    .health-categories {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    .category-card {
+      background: linear-gradient(145deg, #fff0f0, #ffd6d6);
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, background 0.3s;
+      cursor: pointer;
+    }
+
+    .category-card img {
+      width: 70px;
+      height: 70px;
+      margin-bottom: 15px;
+    }
+
+    .category-card h4 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #d63031;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .category-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      background: #d8f9ea;
+    }
+
+    /* TWO COLUMNS SECTION */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .disease-box {
+      background: linear-gradient(145deg, #fff0f0, #ffd6d6);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .disease-box h3 {
+      font-size: 22px;
+      margin-bottom: 15px;
+      color: #d63031;
+      text-align: center;
+    }
+
+    .disease-box ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+      gap: 10px;
+      list-style: none;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .disease-box li {
+      background: #f0f9f8;
+      padding: 8px 0;
+      border-radius: 8px;
+      color: #008080;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    /* HEALTH TOOLS */
+    .health-tools {
+      min-height: 100vh;
+      text-align: center;
+      padding: 100px 80px;
+      background: linear-gradient(135deg, #f1f3f4, #d4e1e1);
+    }
+
+    .health-tools h2 {
+      font-size: 42px;
+      color: #fff;
+      text-shadow: 0 0 12px #ff6b6b;
+      margin-bottom: 60px;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    .tool-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 60px;
+      justify-items: center;
+    }
+
+    .tool {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(145deg, #ffd6d6, #fff0f0);
+      color: #222;
+      width: 260px;
+      height: 260px;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 0 25px rgba(255, 120, 120, 0.3);
+      transition: all 0.4s ease;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tool h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #d63031;
+      z-index: 2;
+      transition: color 0.3s ease;
+    }
+
+    .tool p {
+      opacity: 0;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.5;
+      max-width: 220px;
+      color: #333;
+      margin-top: 10px;
+      text-align: center;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+      transform: translateY(15px);
+      z-index: 2;
+    }
+
+    .tool:hover {
+      background: linear-gradient(145deg, #ff5c5c, #cc0000);
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 0 45px rgba(255, 100, 100, 0.8);
+      color: #fff;
+    }
+
+    .tool:hover h3 {
+      color: #fff;
+    }
+
+    .tool:hover p {
+      opacity: 1;
+      color: #fff;
+      transform: translateY(0);
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #a1c7c7;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 60px;
+      border-radius: 8px 8px 0 0;
+    }
+
+    footer .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    footer p {
+      font-size: 16px;
+      margin: 0;
+    }
+
+    footer .social-icons {
+      display: flex;
+      gap: 20px;
+    }
+
+    footer .social-icons a img {
+      width: 28px;
+      height: 28px;
+      transition: transform 0.3s;
+    }
+
+    footer .social-icons a img:hover {
+      transform: scale(1.2);
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HealthCare+</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="appointment.html">Book Appointment</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-text">
+      <h1>Your Health, Our Priority!</h1>
+      <p>Discover expert advice, wellness tips,<br> and local healthcare services all in one place.</p>
+    </section>
+
+    <section class="search-banner">
+      <h2>Search for Doctors, Hospitals & More</h2>
+      <input type="text" placeholder="Type here to find doctors, hospitals, or services..." />
+      <button>Search</button>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h2>Health Awareness</h2>
+        <h3>Learn more about maintaining a balanced and healthy lifestyle.</h3>
+        <button onclick="window.location.href='learnmore.html'">Learn More</button>
+      </div>
+      <div class="card">
+        <h2>Doctor’s Life Calendar</h2>
+        <h3>Explore how doctors plan their day — consultations, checkups & care.</h3>
+       <button onclick="window.location.href='calendar.html'">View</button>
+      </div>
+    </section>
+
+    <section class="health-categories-section">
+      <h2>Explore Health Categories</h2>
+      <div class="health-categories">
+        <div class="category-card">
+          <img src="https://cdn4.vectorstock.com/i/1000x1000/95/83/modern-nutrition-logo-template-concept-vector-30419583.jpg" alt="Nutrition">
+          <h4>Nutrition</h4>
+          <a href="nutrition.html" class="explore-btn">Explore</a>
+        </div>
+        <div class="category-card">
+          <img src="https://img.icons8.com/color/96/sleep.png" alt="Sleep">
+          <h4>Sleep</h4>
+          <a href="sleep.html" class="explore-btn">Explore</a>
+        </div>
+        <div class="category-card">
+          <img src="https://img.icons8.com/color/96/mental-health.png" alt="Mental Health">
+          <h4>Mental Health</h4>
+          <a href="mental-health.html" class="explore-btn">Explore</a>
+        </div>
+        <div class="category-card">
+          <img src="https://img.icons8.com/color/96/fitness.png" alt="Fitness">
+          <h4>Fitness</h4>
+          <a href="fitness.html" class="explore-btn">Explore</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <a href="diseases.html" class="category-link">
+        <div class="category-box">
+          <img src="images/disease.jpg" alt="A-Z Diseases">
+          <h3>A–Z Diseases</h3>
+          <p>Explore all diseases alphabetically with their symptoms & cures.</p>
+        </div>
+      </a>
+
+      <div class="map-box">
+        <h3>Hospitals & Medical Stores Near You</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0855424101955!2d144.956054315711!3d-37.81720997975152!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577ca8b5e03a52b!2sHospital!5e0!3m2!1sen!2sin!4v1634556789180!5m2!1sen!2sin" 
+        width="100%" height="250" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section class="health-tools">
+      <h2>Health Tools</h2>
+      <div class="tool-cards">
+        <a href="bmi.html" class="tool">
+          <h3>BMI Checker</h3>
+          <p>Calculate your Body Mass Index easily.</p>
+        </a>
+        <a href="heart.html" class="tool">
+          <h3>Heart Rate Monitor</h3>
+          <p>Track your heart rate anytime, anywhere.</p>
+        </a>
+        <a href="diet.html" class="tool">
+          <h3>Diet Planner</h3>
+          <p>Customize your diet to stay fit and healthy.</p>
+        </a>
+        <a href="emergency.html" class="tool">
+          <h3>Emergency Help</h3>
+          <p>Get quick help in case of emergencies.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <p>© 2025 HealthCare+ | Designed by Kshipra Nimburkar | All Rights Reserved</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/kshipra_.11/" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        </a>
+        <a href="https://github.com/nimburkar1109" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub">
+        </a>
+        <a href="https://www.linkedin.com/in/kshipra-nimburkar" target="_blank">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

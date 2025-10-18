@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | HealthCare</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f8ff;
+      margin: 0;
+    }
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    .dashboard {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      height: 100vh;
+    }
+    .sidebar {
+      background-color: #023e8a;
+      color: white;
+      padding: 20px;
+    }
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .sidebar a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+    .sidebar a:hover {
+      background-color: #0077b6;
+    }
+    .main {
+      padding: 30px;
+    }
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      color: #0077b6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+  </header>
+
+  <div class="dashboard">
+    <div class="sidebar">
+      <h2>Menu</h2>
+      <a href="#">Manage Doctors</a>
+      <a href="#">Manage Patients</a>
+      <a href="#">Appointments</a>
+      <a href="#">Feedback</a>
+      <a href="#">Logout</a>
+    </div>
+
+    <div class="main">
+      <h2>Overview</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Doctors</h3>
+          <p>25 Registered</p>
+        </div>
+        <div class="card">
+          <h3>Patients</h3>
+          <p>80 Active</p>
+        </div>
+        <div class="card">
+          <h3>Appointments</h3>
+          <p>45 Today</p>
+        </div>
+        <div class="card">
+          <h3>Feedbacks</h3>
+          <p>12 New</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

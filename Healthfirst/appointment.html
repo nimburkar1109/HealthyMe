@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Appointment | HealthCare+</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f8fa, #dffaf6);
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: #008080;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+  }
+  main {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  h1 {
+    color: #d63031;
+    margin-bottom: 20px;
+  }
+  form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+  input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+  }
+  button {
+    background: #008080;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #005f5f;
+  }
+
+  /* Modal styles */
+  .modal {
+    display: none; /* hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background: rgba(0,0,0,0.5);
+  }
+  .modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    position: relative;
+    animation: slideDown 0.4s ease-out;
+  }
+  .modal-content h2 {
+    color: #d63031;
+    margin-bottom: 15px;
+  }
+  .modal-content p {
+    color: #222;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .close-btn {
+    background: #d63031;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  @keyframes slideDown {
+    0% { transform: translateY(-50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Book Appointment</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="appointment.html">Book Appointment</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="profile.html">Profile</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Book Your Doctor Appointment</h1>
+  <form id="appointment-form">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <select id="specialist" required>
+      <option value="">Select Specialist</option>
+      <option>Cardiologist</option>
+      <option>Dermatologist</option>
+      <option>Nutritionist</option>
+      <option>Psychologist</option>
+      <option>General Physician</option>
+    </select>
+    <input type="date" id="date" required>
+    <textarea id="issue" placeholder="Describe your health issue..." rows="4"></textarea>
+    <button type="submit">Book Appointment</button>
+  </form>
+</main>
+
+<!-- Modal -->
+<div id="popupModal" class="modal">
+  <div class="modal-content">
+    <h2>Appointment Booked!</h2>
+    <p id="modal-text"></p>
+    <button class="close-btn" id="closeModal">Close</button>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("appointment-form");
+  const modal = document.getElementById("popupModal");
+  const modalText = document.getElementById("modal-text");
+  const closeBtn = document.getElementById("closeModal");
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const specialist = document.getElementById("specialist").value;
+    const date = document.getElementById("date").value;
+
+    if (!name || !email || !phone || !specialist || !date) {
+      modalText.innerHTML = "Please fill all required fields!";
+    // } else {
+    //   modalText.innerHTML = `
+    //     <strong>Name:</strong> ${name} <br>
+    //     <strong>Email:</strong> ${email} <br>
+    //     <strong>Phone:</strong> ${phone} <br>
+    //     <strong>Specialist:</strong> ${specialist} <br>
+    //     <strong>Date:</strong> ${date}
+    //   `;
+    //   form.reset();
+    // }
+    }
+    modal.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if(e.target == modal) {
+      modal.style.display = "none";
+    }
+  });
+});
+</script>
+</body>
+</html>

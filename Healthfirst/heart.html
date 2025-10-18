@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heart Rate | HealthCare+</title>
+  <style>
+    /* Full page layout */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #ffecd2, #fcb69f);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: rgba(255,255,255,0.9);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #ff6b6b;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff6b6b;
+    }
+
+    /* Heart Rate Section */
+    .section {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .section h2 {
+      font-size: 3rem;
+      margin-bottom: 30px;
+      color: #ff4757;
+    }
+
+    .section p {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    input[type="number"] {
+      padding: 15px 20px;
+      font-size: 1.5rem;
+      width: 300px;
+      border-radius: 10px;
+      border: 2px solid #ff6b6b;
+      margin-bottom: 20px;
+      outline: none;
+      transition: border-color 0.3s, transform 0.2s;
+    }
+
+    input[type="number"]:focus {
+      border-color: #ff4757;
+      transform: scale(1.05);
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.5rem;
+      color: white;
+      background: #ff6b6b;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #ff4757;
+      transform: scale(1.05);
+    }
+
+    #hr-result {
+      margin-top: 30px;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #ff4757;
+      min-height: 50px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      header h1 {
+        font-size: 2rem;
+      }
+      nav a {
+        font-size: 1rem;
+      }
+      .section h2 {
+        font-size: 2.2rem;
+      }
+      .section p, input[type="number"], button {
+        font-size: 1.2rem;
+      }
+      input[type="number"] {
+        width: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<section class="section">
+  <h2>Heart Rate Checker</h2>
+  <p>Enter your pulse (BPM) to check your heart health</p>
+  <input type="number" id="bpm" placeholder="Your Pulse">
+  <button onclick="checkHeartRate()">Check</button>
+  <p id="hr-result"></p>
+</section>
+
+<script>
+  function checkHeartRate() {
+  const bpm = document.getElementById("bpm").value;
+  let result = "";
+  let recommendation = "";
+
+  if (!bpm) {
+    result = "Please enter your pulse rate.";
+    recommendation = "";
+  } else if (bpm < 60) {
+    result = "Your heart rate is low (Bradycardia).";
+    recommendation = "Recommendation: Consult your doctor.";
+  } else if (bpm <= 100) {
+    result = "Your heart rate is normal.";
+    recommendation = "Recommendation: No doctor visit needed.";
+  } else {
+    result = "Your heart rate is high (Tachycardia).";
+    recommendation = "Recommendation: Consult your doctor immediately.";
+  }
+
+  document.getElementById("hr-result").innerHTML = `<strong>${result}</strong><br>${recommendation}`;
+}
+  
+// function checkHeartRate() {
+//   const bpm = document.getElementById("bpm").value;
+//   let result = "";
+//   if (!bpm) {
+//     result = "Please enter your pulse rate.";
+//   } else if (bpm < 60) {
+//     result = "Your heart rate is low (Bradycardia).";
+//   } else if (bpm <= 100) {
+//     result = "Your heart rate is normal.";
+//   } else {
+//     result = "Your heart rate is high (Tachycardia).";
+//   }
+//   document.getElementById("hr-result").innerText = result;
+// }
+</script>
+</body>
+</html>
